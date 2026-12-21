@@ -7,6 +7,8 @@ import {
 }
 
 // Values
+pub fn audit(String, catalog? : String) -> Report
+
 pub fn check_choices(Graph, Catalog) -> Array[Diagnostic]
 
 pub fn check_sockets(Graph, Array[Link], Catalog) -> Array[Diagnostic]
@@ -64,6 +66,16 @@ pub(all) struct Node {
   id : String
   class_type : String
   inputs : Map[String, @json.Json]
+}
+
+#derive(Eq, @debug.Debug, @json.ToJson)
+pub(all) struct Report {
+  schema_version : Int32
+  node_count : Int32
+  link_count : Int32
+  topology : Topology
+  coverage : Coverage?
+  diagnostics : Array[Diagnostic]
 }
 
 #derive(Eq, @debug.Debug, @json.ToJson)
