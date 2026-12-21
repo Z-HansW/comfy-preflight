@@ -1,0 +1,36 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "Z-HansW/comfy-preflight"
+
+import {
+  "moonbitlang/core/debug",
+  "moonbitlang/core/json",
+}
+
+// Values
+pub fn parse_prompt(String) -> Graph
+
+// Errors
+
+// Types and methods
+#derive(Eq, @debug.Debug, @json.ToJson)
+pub(all) struct Diagnostic {
+  code : String
+  node : String
+  input : String
+  message : String
+}
+
+pub(all) struct Graph {
+  nodes : Map[String, Node]
+  diagnostics : Array[Diagnostic]
+}
+
+pub(all) struct Node {
+  id : String
+  class_type : String
+  inputs : Map[String, @json.Json]
+}
+
+// Type aliases
+
+// Traits
