@@ -13,14 +13,14 @@ name = "Z-HansW/comfy-preflight"
 
 version = "0.1.0"
 
-readme = "README.mbt.md"
+readme = "README.md"
 
 repository = ""
 
 license = "Apache-2.0"
 
-keywords = [ ]
+keywords = [ "comfyui", "workflow", "validation", "json" ]
 
 preferred_target = "native"
 
-description = ""
+description = "Offline API workflow preflight checks for ComfyUI"
