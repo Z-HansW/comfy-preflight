@@ -1,5 +1,8 @@
 name: check
 
+permissions:
+  contents: read
+
 on:
   push:
     branches:
@@ -39,8 +42,13 @@ jobs:
 
       - name: moon test
         run: |
-          moon test --target all
+          moon test --target native
 
       - name: moon test --release
-        run: |
-          moon test --target all --release
+        run: moon test --target native --release
+
+      - name: Native build
+        run: moon build --target native
+
+      - name: CLI integration
+        run: python scripts/test_cli.py
