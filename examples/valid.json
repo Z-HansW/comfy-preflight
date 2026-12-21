@@ -1,0 +1,5 @@
+{
+  "1": {"class_type":"LoadImage","inputs":{"image":"demo.png"}},
+  "2": {"class_type":"ImageScale","inputs":{"image":["1",0],"width":640,"height":360}},
+  "3": {"class_type":"SaveImage","inputs":{"images":["2",0]}}
+}

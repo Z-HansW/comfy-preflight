@@ -1,0 +1,5 @@
+{
+  "LoadImage": {"input":{"required":{"image":[["demo.png"]]}}, "output":["IMAGE","MASK"], "output_node":false},
+  "ImageScale": {"input":{"required":{"image":["IMAGE"],"width":["INT"],"height":["INT"]}},"output":["IMAGE"],"output_node":false},
+  "SaveImage": {"input":{"required":{"images":["IMAGE"]}}, "output":[], "output_node":true}
+}

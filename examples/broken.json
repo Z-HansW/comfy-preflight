@@ -1,0 +1,6 @@
+{
+  "1": {"class_type":"LoadImage","inputs":{"image":"absent.png"}},
+  "2": {"class_type":"ImageScale","inputs":{"image":["1",1],"width":640}},
+  "3": {"class_type":"SaveImage","inputs":{"images":["9",0]}},
+  "4": {"class_type":"ExampleCustomNode","inputs":{}}
+}
