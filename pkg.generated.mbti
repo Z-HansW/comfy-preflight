@@ -9,6 +9,8 @@ import {
 // Values
 pub fn parse_prompt(String) -> Graph
 
+pub fn scan_links(Graph) -> (Array[Link], Array[Diagnostic])
+
 // Errors
 
 // Types and methods
@@ -23,6 +25,14 @@ pub(all) struct Diagnostic {
 pub(all) struct Graph {
   nodes : Map[String, Node]
   diagnostics : Array[Diagnostic]
+}
+
+#derive(Eq, @debug.Debug, @json.ToJson)
+pub(all) struct Link {
+  source : String
+  slot : Int32
+  target : String
+  input : String
 }
 
 pub(all) struct Node {
