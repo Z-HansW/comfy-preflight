@@ -13,6 +13,8 @@ pub fn check_sockets(Graph, Array[Link], Catalog) -> Array[Diagnostic]
 
 pub fn compare_catalog(Graph, Catalog) -> Array[Diagnostic]
 
+pub fn output_coverage(Graph, Array[Link], Catalog) -> Coverage
+
 pub fn parse_catalog(String) -> Catalog
 
 pub fn parse_prompt(String) -> Graph
@@ -27,6 +29,14 @@ pub fn topology(Graph, Array[Link]) -> Topology
 pub(all) struct Catalog {
   classes : Map[String, @json.Json]
   diagnostics : Array[Diagnostic]
+}
+
+#derive(Eq, @debug.Debug, @json.ToJson)
+pub(all) struct Coverage {
+  outputs : Array[String]
+  reachable : Array[String]
+  disconnected : Array[String]
+  complete_catalog : Bool
 }
 
 #derive(Eq, @debug.Debug, @json.ToJson)
