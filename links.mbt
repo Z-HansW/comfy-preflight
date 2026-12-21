@@ -25,7 +25,7 @@ pub fn scan_links(graph : Graph) -> (Array[Link], Array[Diagnostic]) {
                 "invalid_slot", id, input, "Output slot must be a nonnegative integer",
               ),
             )
-          } else if not(graph.nodes.contains(source)) {
+          } else if !graph.nodes.contains(source) {
             problems.push(
               diag(
                 "missing_source",

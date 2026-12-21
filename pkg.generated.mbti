@@ -11,6 +11,8 @@ pub fn parse_prompt(String) -> Graph
 
 pub fn scan_links(Graph) -> (Array[Link], Array[Diagnostic])
 
+pub fn topology(Graph, Array[Link]) -> Topology
+
 // Errors
 
 // Types and methods
@@ -39,6 +41,12 @@ pub(all) struct Node {
   id : String
   class_type : String
   inputs : Map[String, @json.Json]
+}
+
+#derive(Eq, @debug.Debug, @json.ToJson)
+pub(all) struct Topology {
+  order : Array[String]
+  unresolved : Array[String]
 }
 
 // Type aliases
