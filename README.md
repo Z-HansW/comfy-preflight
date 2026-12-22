@@ -60,6 +60,5 @@ The library exports `audit(prompt, catalog?)` and a structured `Report`, which c
 - [ComfyUI graph utilities](https://github.com/Comfy-Org/ComfyUI/blob/master/comfy_execution/graph_utils.py): API prompt connection conventions.
 - [MoonBit documentation](https://docs.moonbitlang.com/): language, JSON and native toolchain.
 
-Original implementation informed by public interface documentation; no ComfyUI source has been copied. The MoonBit starter scaffold is generated with `moon new`. Development is AI-assisted, with code and test changes recorded as separate meaningful commits. Human participants must understand and review the project before using it in a competition.
-
+Original implementation informed by public interface documentation; no ComfyUI source has been copied. The MoonBit starter scaffold is generated with `moon new`. Development is AI-assisted, with code and test changes recorded as separate meaningful commits.
 Apache-2.0; see `LICENSE`.
